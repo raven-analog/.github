@@ -6,6 +6,7 @@
   <a href="https://github.com/raven-analog/raven"><img src="https://img.shields.io/badge/Raven-receiver-ed0101?style=for-the-badge" alt="Raven, the receiver"></a>
   <a href="https://github.com/raven-analog/raven-webflasher"><img src="https://img.shields.io/badge/Install-web_flasher-13181e?style=for-the-badge" alt="Install with the web flasher"></a>
   <a href="https://github.com/raven-analog/raven/releases/latest"><img src="https://img.shields.io/github/v/release/raven-analog/raven?style=for-the-badge&label=Latest&color=13181e" alt="Latest release"></a>
+  <a href="https://discord.gg/dETRDc6Jw2"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join the Raven Discord"></a>
 </p>
 
 <p align="center">
@@ -41,6 +42,7 @@
 - **Supported for now:** fully stock DJI Goggles 3 on firmware **01.00.1600**. tinkerglass support comes later.
 - **Don't upgrade or downgrade the DJI firmware** while Raven is installed.
 - **Remove:** web flasher → connect → **Remove RAVEN**, then restart the goggles once.
+- **Questions, help or flight reports:** join the **[Raven Discord](https://discord.gg/dETRDc6Jw2)**.
 
 <br>
 
